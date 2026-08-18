@@ -8,15 +8,15 @@ I am a **Full-Stack Web Developer** Passionate about the JavaScript ecosystem, m
 
 ### 🚀 Featured Projects
 
-* **[E-Siha](https://github.com/AbdellahElAzyfy)**
+* **[E-Siha](https://github.com/AbdellahElAzyfy)** **(Currently working on it)**
   * *Tech Stack:* Node.js, Express, React, PostgreSQL/MongoDB
   * A secure digital health record platform enabling patients and clinicians to track medical histories, visit records, and extract structured data from prescriptions using AI. Features one-time QR codes for instant, encrypted data sharing.
 
-* **[DevTribe](https://github.com/AbdellahElAzyfy)**
+* **[DevTribe](https://devtribe.vercel.app/)**
   * *Tech Stack:* Node.js, Express, React, REST API
   * An interactive community space for developers to share technical insights, collaborate in specialized groups, and engage in technical discussions.
 
-* **[Mapty](https://github.com/AbdellahElAzyfy)**
+* **[Mapty](https://mapty-one-lemon.vercel.app/)**
   * *Tech Stack:* React, Leaflet API, Geolocation API
   * A workout tracking web application that logs running and cycling activities directly on an interactive map using location data.
 
