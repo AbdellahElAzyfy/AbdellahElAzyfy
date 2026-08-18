@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Abdellah El Azyfy 👋
 
-<!--
-**AbdellahElAzyfy/AbdellahElAzyfy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Full-Stack Web Developer** Passionate about the JavaScript ecosystem, modern full-stack architectures, and building high-performance web applications.
 
-Here are some ideas to get you started:
+🏆 **1st Place Winner** – ITRI AI Hackathon (April 2026)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Projects
+
+* **[E-Siha](https://github.com/AbdellahElAzyfy)**
+  * *Tech Stack:* Node.js, Express, React, PostgreSQL/MongoDB
+  * A secure digital health record platform enabling patients and clinicians to track medical histories, visit records, and extract structured data from prescriptions using AI. Features one-time QR codes for instant, encrypted data sharing.
+
+* **[DevTribe](https://github.com/AbdellahElAzyfy)**
+  * *Tech Stack:* Node.js, Express, React, REST API
+  * An interactive community space for developers to share technical insights, collaborate in specialized groups, and engage in technical discussions.
+
+* **[Mapty](https://github.com/AbdellahElAzyfy)**
+  * *Tech Stack:* React, Leaflet API, Geolocation API
+  * A workout tracking web application that logs running and cycling activities directly on an interactive map using location data.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+* **Frontend:** JavaScript (ES6+), React, HTML5, CSS3
+* **Backend & Databases:** Node.js, Express, PHP, Laravel, SQL, NoSQL, RESTful APIs
+* **Tools & DevOps:** Git, GitHub, Docker, Figma, AI Tools
+
+---
+
+### 📬 Connect with Me
+
+* **LinkedIn:** [linkedin.com/in/abdellah-el-azyfy-4aa502295](https://linkedin.com/in/abdellah-el-azyfy-4aa502295)
+* **Email:** [abdallahelazyfy47@gmail.com](mailto:abdallahelazyfy47@gmail.com)
+* **Location:** Tangier, Morocco
